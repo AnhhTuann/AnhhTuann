@@ -1,10 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150">
   <defs>
     <linearGradient id="nameGold" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#B98B49"/><stop offset="48%" stop-color="#F5DEA7"/><stop offset="100%" stop-color="#E8CE87"/></linearGradient>
+    <linearGradient id="nameAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#79D9BD"/>
+      <stop offset="24%" stop-color="#8FA9F8"/>
+      <stop offset="48%" stop-color="#E8CE87"/>
+      <stop offset="72%" stop-color="#E9A1C5"/>
+      <stop offset="100%" stop-color="#F3A683"/>
+    </linearGradient>
     <filter id="softGlow" x="-15%" y="-30%" width="130%" height="160%"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
   </defs>
   <style>.name{font-family:Inter,'Segoe UI',Roboto,Arial,sans-serif;font-size:52px;font-weight:800;fill:url(#nameGold);text-anchor:middle;letter-spacing:2.5px}.title{font-family:Inter,'Segoe UI',Roboto,Arial,sans-serif;font-size:20px;font-weight:600;fill:#98A3B4;text-anchor:middle;letter-spacing:11px}</style>
   <text x="450" y="68" class="name" filter="url(#softGlow)">NGUYEN DUC ANH TUAN</text>
-  <path d="M270 94 H630" stroke="url(#nameGold)" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
+  <path d="M270 94 H630" stroke="url(#nameAccent)" stroke-width="1.6" stroke-linecap="round" opacity=".65"/>
   <text x="450" y="130" class="title">FRONTEND ENGINEER</text>
 </svg>
