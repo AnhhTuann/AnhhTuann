@@ -40,7 +40,7 @@
   🔗 <a href="https://github.com/AnhhTuann"><b>github.com/AnhhTuann</b></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                            FEATURED CV                               -->
@@ -56,7 +56,7 @@
   </a>
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                             ABOUT ME                                 -->
@@ -78,7 +78,7 @@
 
 <br clear="both"/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
@@ -96,7 +96,7 @@
 - 🧹 **Clean Code & Performance:** Committed to ESLint, Prettier, and Git-based version control for maintainable codebases.
 - 🤖 **AI-Powered Workflow:** Integrate AI tools (Gemini, Antigravity IDE) for debugging and optimization — reducing deployment time by **~30%**.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                       TECH STACK & TOOLS                             -->
@@ -122,7 +122,7 @@
 | ☁️ **Deployment** | Vercel, Render, Neon, Docker |
 | 🐧 **OS** | Linux (Manjaro, Arch, Ubuntu), Windows |
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                       GITHUB ANALYTICS                               -->
@@ -150,7 +150,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anhhtuann&theme=github_dark" alt="GitHub Contributions" width="100%"/>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                       LEARNING RESOURCES                             -->
@@ -217,7 +217,7 @@
 
 </details>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                            EDUCATION                                 -->
@@ -234,7 +234,7 @@
 **📜 Certifications:**
 - TOEIC — Score: **550**
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
+<img src="divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                              FOOTER                                  -->
