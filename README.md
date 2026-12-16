@@ -13,7 +13,7 @@
 <br/>
 
 <p align="center">
-  <img src="avatar-animated.svg" width="165" alt="Tuan's animated Champagne Gold avatar"/>
+  <img src="avatar-animated.svg" width="165" alt="Tuan's animated multicolor semantic-accent avatar with Champagne Gold frame"/>
 </p>
 
 <p align="center">
@@ -26,12 +26,12 @@
   </a>
 </p>
 
-<!-- Social Badges -->
+<!-- Social Badges: Champagne Gold primary + semantic Jade/Glacier/Lagoon/Coral/Orchid/Ruby/Lime accents -->
 <p align="center">
   <a href="https://github.com/AnhhTuann"><img src="https://img.shields.io/badge/GitHub-252C40?style=for-the-badge&logo=github&logoColor=E8CE87"/></a>&nbsp;
-  <a href="mailto:tuannguyen25101999@gmail.com"><img src="https://img.shields.io/badge/Email-E8CE87?style=for-the-badge&logo=gmail&logoColor=0F111A"/></a>&nbsp;
-  <a href="https://www.facebook.com/anhhtuann1999"><img src="https://img.shields.io/badge/Facebook-252C40?style=for-the-badge&logo=facebook&logoColor=E8CE87"/></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=anhhtuann&label=Profile+Views&color=E8CE87&style=for-the-badge" alt="Profile Views"/>
+  <a href="mailto:tuannguyen25101999@gmail.com"><img src="https://img.shields.io/badge/Email-252B36?style=for-the-badge&logo=gmail&logoColor=F3A683"/></a>&nbsp;
+  <a href="https://www.facebook.com/anhhtuann1999"><img src="https://img.shields.io/badge/Facebook-252B36?style=for-the-badge&logo=facebook&logoColor=8FA9F8"/></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=anhhtuann&label=Profile+Views&labelColor=252B36&color=353E4D&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 <!-- Contact Info -->
@@ -52,7 +52,7 @@
 
 <p align="center">
   <a href="CV_Nguyen_Duc_Anh_Tuan_Frontend_Engineer.pdf" download>
-    <img src="https://img.shields.io/badge/⬇️%20Download%20Full%20CV-PDF-blue?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="Download CV"/>
+    <img src="https://img.shields.io/badge/⬇️%20Download%20Full%20CV-PDF-252B36?style=for-the-badge&logo=adobeacrobatreader&logoColor=F3A683" alt="Download CV"/>
   </a>
 </p>
 
@@ -133,15 +133,15 @@
 </h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=anhhtuann&theme=github_dark&hide_border=true&ring=E8CE87&fire=E8CE87&currStreakLabel=E8CE87" alt="GitHub Streak" width="49%"/>
+  <img src="https://streak-stats.demolab.com/?user=anhhtuann&theme=github_dark&hide_border=true&ring=E8CE87&fire=F3A683&currStreakLabel=8FA9F8&sideNums=83CEDB&sideLabels=E9A1C5" alt="GitHub Streak" width="49%"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=anhhtuann&show_icons=true&hide_border=true&bg_color=0F111A&title_color=E8CE87&text_color=EDF2F7&icon_color=E8CE87&border_color=313A52" alt="Tuan's GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=anhhtuann&show_icons=true&hide_border=true&bg_color=0F111A&title_color=E8CE87&text_color=EDF2F7&icon_color=79D9BD&border_color=353E4D" alt="Tuan's GitHub Stats" height="180"/>
   &nbsp;
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=anhhtuann&hide_border=true&layout=compact&bg_color=0F111A&title_color=E8CE87&text_color=EDF2F7&border_color=313A52" alt="Top Languages" height="180"/>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=anhhtuann&hide_border=true&layout=compact&bg_color=0F111A&title_color=83CEDB&text_color=EDF2F7&border_color=353E4D" alt="Top Languages" height="180"/>
 </div>
 
 <br/>
