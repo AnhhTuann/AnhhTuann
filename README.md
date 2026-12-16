@@ -147,7 +147,7 @@
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anhhtuann&theme=github_dark" alt="GitHub Contributions" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anhhtuann&theme=github_dark&title_color=E8CE87&text_color=EDF2F7&bg_color=0F111A&border_color=313A52&icon_color=8FA9F8&chart_color=79D9BD" alt="GitHub Contributions" width="100%"/>
 </div>
 
 <img src="divider.svg" width="100%"/>
