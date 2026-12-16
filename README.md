@@ -13,7 +13,7 @@
 <br/>
 
 <p align="center">
-  <img src="avatar-animated.svg" width="165" alt="Tuan's animated multicolor semantic-accent avatar with Champagne Gold frame"/>
+  <img src="avatar-animated.svg" width="165" alt="Tuan's animated Champagne Gold avatar"/>
 </p>
 
 <p align="center">
@@ -22,11 +22,11 @@
 
 <p align="center">
   <a href="https://github.com/AnhhTuann">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=E8CE87&center=true&vCenter=true&multiline=true&width=850&height=70&lines=Web+Development+%7C+Scalable+UI+%7C+Creative+Coding" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=83CEDB&center=true&vCenter=true&multiline=true&width=850&height=70&lines=Web+Development+%7C+Scalable+UI+%7C+Creative+Coding" alt="Typing SVG"/>
   </a>
 </p>
 
-<!-- Social Badges: Champagne Gold primary + semantic Jade/Glacier/Lagoon/Coral/Orchid/Ruby/Lime accents -->
+<!-- Social Badges: dark neutral surfaces with one semantic accent per service -->
 <p align="center">
   <a href="https://github.com/AnhhTuann"><img src="https://img.shields.io/badge/GitHub-252C40?style=for-the-badge&logo=github&logoColor=E8CE87"/></a>&nbsp;
   <a href="mailto:tuannguyen25101999@gmail.com"><img src="https://img.shields.io/badge/Email-252B36?style=for-the-badge&logo=gmail&logoColor=F3A683"/></a>&nbsp;
@@ -133,15 +133,15 @@
 </h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=anhhtuann&theme=github_dark&hide_border=true&ring=E8CE87&fire=F3A683&currStreakLabel=8FA9F8&sideNums=83CEDB&sideLabels=E9A1C5" alt="GitHub Streak" width="49%"/>
+  <img src="https://streak-stats.demolab.com/?user=anhhtuann&theme=github_dark&hide_border=true&ring=E8CE87&fire=EF7D87&currStreakLabel=8FA9F8&currStreakNum=79D9BD&sideNums=83CEDB&sideLabels=E9A1C5&dates=B6D98B&stroke=E8CE87&border=313A52&background=0F111A" alt="GitHub Streak" width="49%"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=anhhtuann&show_icons=true&hide_border=true&bg_color=0F111A&title_color=E8CE87&text_color=EDF2F7&icon_color=79D9BD&border_color=353E4D" alt="Tuan's GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=anhhtuann&show_icons=true&hide_border=true&bg_color=0F111A&title_color=E8CE87&text_color=EDF2F7&icon_color=79D9BD&border_color=313A52" alt="Tuan's GitHub Stats" height="180"/>
   &nbsp;
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=anhhtuann&hide_border=true&layout=compact&bg_color=0F111A&title_color=83CEDB&text_color=EDF2F7&border_color=353E4D" alt="Top Languages" height="180"/>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=anhhtuann&hide_border=true&layout=compact&bg_color=0F111A&title_color=83CEDB&text_color=EDF2F7&border_color=313A52" alt="Top Languages" height="180"/>
 </div>
 
 <br/>
