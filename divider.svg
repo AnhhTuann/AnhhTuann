@@ -1,5 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
-  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#313A52" stop-opacity="0"/><stop offset=".5" stop-color="#E8CE87"/><stop offset="1" stop-color="#313A52" stop-opacity="0"/></linearGradient></defs>
-  <path d="M0 12 H575 M625 12 H1200" stroke="url(#g)" stroke-width="1.4"/>
+  <defs>
+    <linearGradient id="semanticDivider" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#353E4D" stop-opacity="0"/>
+      <stop offset="12%" stop-color="#79D9BD" stop-opacity=".72"/>
+      <stop offset="25%" stop-color="#8FA9F8" stop-opacity=".72"/>
+      <stop offset="38%" stop-color="#83CEDB" stop-opacity=".78"/>
+      <stop offset="50%" stop-color="#E8CE87"/>
+      <stop offset="62%" stop-color="#F3A683" stop-opacity=".78"/>
+      <stop offset="75%" stop-color="#E9A1C5" stop-opacity=".72"/>
+      <stop offset="87%" stop-color="#EF7D87" stop-opacity=".72"/>
+      <stop offset="95%" stop-color="#B6D98B" stop-opacity=".62"/>
+      <stop offset="100%" stop-color="#353E4D" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 12 H575 M625 12 H1200" stroke="url(#semanticDivider)" stroke-width="1.6"/>
   <path d="M600 5 L607 12 L600 19 L593 12Z" fill="#E8CE87"/>
+  <circle cx="560" cy="12" r="2" fill="#83CEDB" opacity=".85"/>
+  <circle cx="640" cy="12" r="2" fill="#E9A1C5" opacity=".85"/>
 </svg>
