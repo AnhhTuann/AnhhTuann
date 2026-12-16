@@ -3,7 +3,7 @@
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Hi%20👋%20I'm%20Tuan&fontSize=55&fontColor=fff&animation=twinkling&fontAlignY=34&desc=Frontend%20Engineer%20%7C%20Creative%20Coder%20%7C%20Vietnam&descAlignY=54&descAlign=50" width="100%"/>
+  <img src="banner.svg" width="100%" alt="Hi, I'm Tuan — Frontend Engineer"/>
 </div>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
@@ -13,7 +13,7 @@
 <br/>
 
 <p align="center">
-  <img src="avatar.svg" width="150" alt="Tuan's Avatar"/>
+  <img src="avatar.svg" width="165" alt="Tuan's Avatar"/>
 </p>
 
 <p align="center">
@@ -22,16 +22,16 @@
 
 <p align="center">
   <a href="https://github.com/AnhhTuann">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=F7159C&center=true&vCenter=true&multiline=true&width=850&height=70&lines=Web+Development+%7C+Scalable+UI+%7C+Creative+Coding" alt="Typing SVG"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=3000&pause=1000&color=E8CE87&center=true&vCenter=true&multiline=true&width=850&height=70&lines=Web+Development+%7C+Scalable+UI+%7C+Creative+Coding" alt="Typing SVG"/>
   </a>
 </p>
 
 <!-- Social Badges -->
 <p align="center">
-  <a href="https://github.com/AnhhTuann"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/></a>&nbsp;
-  <a href="mailto:tuannguyen25101999@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>&nbsp;
-  <a href="https://www.facebook.com/anhhtuann1999"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>&nbsp;
-  <img src="https://komarev.com/ghpvc/?username=anhhtuann&label=Profile+Views&color=F7159C&style=for-the-badge" alt="Profile Views"/>
+  <a href="https://github.com/AnhhTuann"><img src="https://img.shields.io/badge/GitHub-252C40?style=for-the-badge&logo=github&logoColor=E8CE87"/></a>&nbsp;
+  <a href="mailto:tuannguyen25101999@gmail.com"><img src="https://img.shields.io/badge/Email-E8CE87?style=for-the-badge&logo=gmail&logoColor=0F111A"/></a>&nbsp;
+  <a href="https://www.facebook.com/anhhtuann1999"><img src="https://img.shields.io/badge/Facebook-252C40?style=for-the-badge&logo=facebook&logoColor=E8CE87"/></a>&nbsp;
+  <img src="https://komarev.com/ghpvc/?username=anhhtuann&label=Profile+Views&color=E8CE87&style=for-the-badge" alt="Profile Views"/>
 </p>
 
 <!-- Contact Info -->
@@ -40,7 +40,7 @@
   🔗 <a href="https://github.com/AnhhTuann"><b>github.com/AnhhTuann</b></a>
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                            FEATURED CV                               -->
@@ -56,7 +56,7 @@
   </a>
 </p>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                             ABOUT ME                                 -->
@@ -78,7 +78,7 @@
 
 <br clear="both"/>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
@@ -96,7 +96,7 @@
 - 🧹 **Clean Code & Performance:** Committed to ESLint, Prettier, and Git-based version control for maintainable codebases.
 - 🤖 **AI-Powered Workflow:** Integrate AI tools (Gemini, Antigravity IDE) for debugging and optimization — reducing deployment time by **~30%**.
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                       TECH STACK & TOOLS                             -->
@@ -122,7 +122,7 @@
 | ☁️ **Deployment** | Vercel, Render, Neon, Docker |
 | 🐧 **OS** | Linux (Manjaro, Arch, Ubuntu), Windows |
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                       GITHUB ANALYTICS                               -->
@@ -133,24 +133,24 @@
 </h2>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=anhhtuann&theme=radical&hide_border=true&ring=F7159C&fire=F7159C&currStreakLabel=F7159C" alt="GitHub Streak" width="49%"/>
+  <img src="https://streak-stats.demolab.com/?user=anhhtuann&theme=github_dark&hide_border=true&ring=E8CE87&fire=E8CE87&currStreakLabel=E8CE87" alt="GitHub Streak" width="49%"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=anhhtuann&show_icons=true&theme=radical&hide_border=true&icon_color=F7159C&title_color=F7159C" alt="Tuan's GitHub Stats" height="180"/>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=anhhtuann&show_icons=true&hide_border=true&bg_color=0F111A&title_color=E8CE87&text_color=EDF2F7&icon_color=E8CE87&border_color=313A52" alt="Tuan's GitHub Stats" height="180"/>
   &nbsp;
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=anhhtuann&theme=radical&hide_border=true&layout=compact&title_color=F7159C" alt="Top Languages" height="180"/>
+  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=anhhtuann&hide_border=true&layout=compact&bg_color=0F111A&title_color=E8CE87&text_color=EDF2F7&border_color=313A52" alt="Top Languages" height="180"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anhhtuann&theme=radical" alt="GitHub Contributions" width="100%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=anhhtuann&theme=github_dark" alt="GitHub Contributions" width="100%"/>
 </div>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                       LEARNING RESOURCES                             -->
@@ -217,7 +217,7 @@
 
 </details>
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                            EDUCATION                                 -->
@@ -234,14 +234,14 @@
 **📜 Certifications:**
 - TOEIC — Score: **550**
 
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png" width="100%"/>
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/divider.svg" width="100%"/>
 
 <!-- ════════════════════════════════════════════════════════════════════ -->
 <!--                              FOOTER                                  -->
 <!-- ════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling" width="100%"/>
+  <img src="divider.svg" width="100%" alt="Champagne Gold divider"/>
 </div>
 
 <p align="center">
