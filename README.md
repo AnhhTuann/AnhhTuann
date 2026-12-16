@@ -13,7 +13,7 @@
 <br/>
 
 <p align="center">
-  <img src="avatar.svg" width="165" alt="Tuan's Avatar"/>
+  <img src="avatar-animated.svg" width="165" alt="Tuan's animated Champagne Gold avatar"/>
 </p>
 
 <p align="center">
